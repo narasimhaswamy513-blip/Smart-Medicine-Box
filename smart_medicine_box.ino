@@ -6,7 +6,7 @@
 // ---------- Firebase Config ----------
 #define FIREBASE_HOST "YOUR_FIREBASE_DATABASE_URL"
 #define FIREBASE_AUTH "YOUR_FIREBASE_AUTH_TOKEN"
-#define WIFI_SSID "......................."
+#define WIFI_SSID "YOUR_WIFI_SSID"
 #define WIFI_PASSWORD "..................."
 
 // ---------- RTC ----------
