@@ -4,8 +4,8 @@
 #include <IOXhop_FirebaseESP32.h>
 
 // ---------- Firebase Config ----------
-#define FIREBASE_HOST "..................."
-#define FIREBASE_AUTH "..................."
+#define FIREBASE_HOST "YOUR_FIREBASE_DATABASE_URL"
+#define FIREBASE_AUTH "YOUR_FIREBASE_AUTH_TOKEN"
 #define WIFI_SSID "......................."
 #define WIFI_PASSWORD "..................."
 
